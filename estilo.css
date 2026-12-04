@@ -177,7 +177,7 @@ section.bloco { padding: 96px 0; }
 .oferta li { position: relative; padding: 10px 0 10px 38px; border-bottom: 1px dashed #E2E5DD; font-size: 18px; line-height: 1.4; }
 .oferta li::before { content: ""; position: absolute; left: 0; top: 12px; width: 24px; height: 24px; border-radius: 50%; background: var(--mata) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23F2B705' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center / 15px no-repeat; }
 .preco-rotulo { font-family: var(--titulo); font-weight: 600; font-size: 18px; color: var(--cinza); }
-.preco { font-family: var(--titulo); font-weight: 800; font-stretch: 78%; font-size: 108px; line-height: 0.9; color: var(--mata); margin: 6px 0 4px; }
+.preco { font-family: var(--titulo); font-weight: 800; font-stretch: 78%; font-size: 108px; line-height: 0.9; color: var(--mata); margin: 6px 0 26px; }
 .preco small { font-size: 0.4em; vertical-align: 0.95em; margin-right: 4px; }
 .preco-nota { font-size: 17px; color: var(--cinza); margin-bottom: 26px; }
 .oferta .botao { width: 100%; }
