@@ -191,7 +191,7 @@ section.bloco { padding: 96px 0; }
 
 /* autor */
 .autor { display: grid; grid-template-columns: 200px 1fr; gap: 40px; align-items: center; }
-.autor .monograma { width: 200px; height: 200px; border-radius: 50%; background: var(--mata) url("img/ipe-quadrado.svg") center / cover no-repeat; box-shadow: 0 0 0 6px #fff, 0 0 0 8px var(--ipe); }
+.autor .monograma { width: 200px; height: 200px; border-radius: 50%; background: var(--mata) url("img/autor.jpg") center / cover no-repeat; box-shadow: 0 0 0 6px #fff, 0 0 0 8px var(--ipe); }
 
 /* faq */
 .faq { margin-top: 36px; }
@@ -210,7 +210,7 @@ section.bloco { padding: 96px 0; }
 .final .selinhos svg { color: var(--ipe); }
 
 footer { background: #0E211D; color: #8FA39A; font-size: 14px; line-height: 1.6; padding: 40px 0 120px; text-align: center; }
-footer img { width: 110px; margin: 0 auto 18px; opacity: 0.9; }
+footer img { width: 190px; margin: 0 auto 18px; opacity: 0.9; }
 footer p { max-width: 720px; margin: 0 auto 10px; }
 footer strong { color: var(--ipe-claro); }
 
